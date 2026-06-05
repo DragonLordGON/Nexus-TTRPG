@@ -1,0 +1,44 @@
+
+{
+  "ui": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "create": "Create",
+    "import": "Import",
+    "export": "Export",
+    "settings": "Settings",
+    "back": "Back",
+    "close": "Close",
+    "confirm": "Confirm"
+  },
+  "nav": {
+    "characters": "Characters",
+    "homebrew": "Homebrew",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "sheet": {
+    "level": "Level",
+    "hit_points": "Hit Points",
+    "armor_class": "Armor Class",
+    "speed": "Speed",
+    "initiative": "Initiative",
+    "proficiency_bonus": "Proficiency Bonus",
+    "attributes": "Attributes",
+    "skills": "Skills",
+    "inventory": "Inventory",
+    "spells": "Spells",
+    "notes": "Notes"
+  },
+  "dice": {
+    "roll": "Roll",
+    "result": "Result",
+    "history": "Roll History"
+  },
+  "errors": {
+    "missing_pack": "This character requires a missing homebrew pack",
+    "invalid_file": "This file is invalid or corrupted",
+    "unsupported_version": "This file was created with a newer version of Nexus"
+  }
+}

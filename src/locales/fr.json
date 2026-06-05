@@ -1,0 +1,44 @@
+
+{
+  "ui": {
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "create": "Créer",
+    "import": "Importer",
+    "export": "Exporter",
+    "settings": "Paramètres",
+    "back": "Retour",
+    "close": "Fermer",
+    "confirm": "Confirmer"
+  },
+  "nav": {
+    "characters": "Personnages",
+    "homebrew": "Homebrew",
+    "settings": "Paramètres",
+    "about": "À propos"
+  },
+  "sheet": {
+    "level": "Niveau",
+    "hit_points": "Points de vie",
+    "armor_class": "Classe d'armure",
+    "speed": "Vitesse",
+    "initiative": "Initiative",
+    "proficiency_bonus": "Bonus de maîtrise",
+    "attributes": "Attributs",
+    "skills": "Compétences",
+    "inventory": "Inventaire",
+    "spells": "Sorts",
+    "notes": "Notes"
+  },
+  "dice": {
+    "roll": "Lancer",
+    "result": "Résultat",
+    "history": "Historique des lancers"
+  },
+  "errors": {
+    "missing_pack": "Ce personnage nécessite un pack homebrew manquant",
+    "invalid_file": "Ce fichier est invalide ou corrompu",
+    "unsupported_version": "Ce fichier a été créé avec une version plus récente de Nexus"
+  }
+}
